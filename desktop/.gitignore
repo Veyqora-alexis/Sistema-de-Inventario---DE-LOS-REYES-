@@ -1,0 +1,6 @@
+node_modules/
+dist/
+resources/jre/
+resources/pgsql/
+resources/backend/
+resources/frontend/

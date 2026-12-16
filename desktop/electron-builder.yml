@@ -1,0 +1,40 @@
+# Instalador de Windows (NSIS). Generar con: npm run dist
+# (antes ejecutar scripts\preparar-recursos.ps1 para llenar resources\)
+appId: pe.delosreyes.erp
+productName: De los Reyes ERP
+copyright: De los Reyes S.A.C.
+directories:
+  output: dist
+  buildResources: build
+files:
+  - src/**/*
+  - package.json
+# JRE, PostgreSQL, backend y frontend van FUERA del asar, en resources\
+extraResources:
+  - from: resources/jre
+    to: jre
+  - from: resources/pgsql
+    to: pgsql
+  - from: resources/backend
+    to: backend
+  - from: resources/frontend
+    to: frontend
+win:
+  target:
+    - target: nsis
+      arch: [x64]
+  icon: build/icon.png
+  # Sin certificado de firma de código: Windows SmartScreen mostrará un aviso
+  # la primera vez ("Más información" → "Ejecutar de todas formas").
+  signAndEditExecutable: true
+nsis:
+  oneClick: false
+  perMachine: false
+  allowToChangeInstallationDirectory: true
+  createDesktopShortcut: always
+  createStartMenuShortcut: true
+  shortcutName: De los Reyes ERP
+  # Los DATOS viven en %LOCALAPPDATA%\DeLosReyesERP y NO se borran al desinstalar
+  deleteAppDataOnUninstall: false
+  artifactName: DeLosReyesERP-Setup-${version}.exe
+  language: "3082"

@@ -1,0 +1,6 @@
+Esta carpeta la llena scripts\preparar-recursos.ps1:
+  jre\       Java 17 recortado (jlink) — java.exe para el backend
+  pgsql\     PostgreSQL 16 para Windows x64 (binarios: bin\initdb.exe, pg_ctl.exe, ...)
+  backend\   erp.jar (Spring Boot)
+  frontend\  build de Vite (index.html + assets)
+No se versiona (ver .gitignore).

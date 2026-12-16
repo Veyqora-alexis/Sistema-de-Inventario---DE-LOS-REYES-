@@ -1,0 +1,11 @@
+/* styles/fonts.css
+ *
+ * La app de escritorio debe funcionar SIN Internet, así que no se cargan
+ * fuentes desde Google Fonts. La pila de fuentes usa Inter si está instalada
+ * en el equipo y, si no, Segoe UI (viene con Windows 10/11), que tiene una
+ * apariencia equivalente. Para empaquetar Inter, colocar los .woff2 en
+ * src/assets/fonts/ y declarar aquí los @font-face con src: url(...).
+ */
+:root {
+  --font-sans: 'Inter', 'Segoe UI Variable Text', 'Segoe UI', system-ui, -apple-system, sans-serif;
+}

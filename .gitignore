@@ -1,0 +1,32 @@
+# Respaldos locales del código (no versionar)
+_respaldo*
+
+# Dependencias y compilados
+node_modules/
+dist/
+dist-ssr/
+target/
+build/
+!desktop/build/
+
+# Datos, registros y secretos locales
+logs/
+*.log
+.env
+.env.*
+!.env.example
+*.local
+inventario/config/erp-local.properties
+inventario/uploads/
+
+# Recursos pesados del instalador (se generan con preparar-recursos.ps1)
+desktop/resources/jre/
+desktop/resources/pgsql/
+desktop/resources/backend/
+desktop/resources/frontend/
+
+# Editores y sistema
+.idea/
+*.iml
+.DS_Store
+Thumbs.db

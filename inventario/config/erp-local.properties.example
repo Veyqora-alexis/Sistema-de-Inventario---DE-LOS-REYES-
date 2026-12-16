@@ -1,0 +1,14 @@
+# =============================================================================
+# Configuración LOCAL de desarrollo — copiar a erp-local.properties
+# Este archivo de ejemplo SÍ se versiona; erp-local.properties NO.
+# =============================================================================
+# Secreto JWT: mínimo 32 caracteres aleatorios. Generar con:
+#   PowerShell: [Convert]::ToBase64String((1..48 | % {Get-Random -Max 256}))
+JWT_SECRET=CAMBIAR_POR_UN_SECRETO_ALEATORIO_DE_AL_MENOS_32_CARACTERES
+
+# Contraseña del PostgreSQL de desarrollo (la de docker-compose.yml)
+DB_PASSWORD=CAMBIAR
+
+# Opcional: envío de boletas por correo (necesita Internet)
+# RESEND_API_KEY=re_xxx
+# TEST_EMAIL_RECIPIENT=tu-correo@ejemplo.com
